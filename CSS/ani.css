@@ -1,0 +1,65 @@
+/* CSS Document */
+.body {
+    margin: 0px;
+    background-color: black;
+}
+.container {
+    width: 100%;
+    height: 97vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    margin: 0px;
+}
+
+.box {
+    width: 300px;
+    height: 150px;
+    background-color: #000000;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+.box p {
+    z-index: 1;
+    color: rgb(0, 0, 0);
+    margin-left: 11px;
+    margin-top: -3px;
+    font-size: 8px;
+}
+
+.box::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 300%;
+    background-image: linear-gradient(360deg, lightblue, lightgreen);
+    animation: roteig 3s linear infinite;
+    transition: all 0.2s linear;
+}
+
+@keyframes roteig {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.box::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    background-image:url(../img/BMLG.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 15px;
+}
